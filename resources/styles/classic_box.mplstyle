@@ -1,0 +1,76 @@
+# Classic closed-box scientific style: serif typography, four-sided inward ticks, crisp spines.
+
+figure.constrained_layout.use: True
+figure.facecolor: white
+figure.edgecolor: white
+
+axes.facecolor: white
+axes.edgecolor: 1A1A1A
+axes.linewidth: 0.75
+axes.labelcolor: 1A1A1A
+axes.titlecolor: 1A1A1A
+axes.titlepad: 6.0
+axes.labelpad: 4.5
+axes.spines.top: True
+axes.spines.right: True
+axes.axisbelow: True
+axes.autolimit_mode: round_numbers
+axes.grid: False
+axes.grid.axis: both
+axes.grid.which: major
+axes.unicode_minus: True
+axes.prop_cycle: cycler('color', ['0C5DA5', '00B945', 'FF9500', 'FF2C00', '845B97', '474747', '9E9E9E'])
+
+text.color: 1A1A1A
+font.family: serif
+font.serif: Times New Roman, STIXGeneral, Liberation Serif, Nimbus Roman, DejaVu Serif, serif
+mathtext.fontset: stix
+
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.size: 4.0
+xtick.minor.size: 2.0
+ytick.major.size: 4.0
+ytick.minor.size: 2.0
+xtick.major.width: 0.75
+xtick.minor.width: 0.55
+ytick.major.width: 0.75
+ytick.minor.width: 0.55
+xtick.major.pad: 4.5
+ytick.major.pad: 4.5
+xtick.color: 1A1A1A
+ytick.color: 1A1A1A
+
+grid.color: 8A8A8A
+grid.linestyle: :
+grid.linewidth: 0.6
+grid.alpha: 0.45
+
+lines.linewidth: 1.5
+lines.markersize: 4.5
+lines.markeredgewidth: 0.75
+patch.linewidth: 0.75
+
+legend.frameon: False
+legend.fancybox: False
+legend.framealpha: 0.95
+legend.edgecolor: 1A1A1A
+legend.borderaxespad: 0.4
+legend.handlelength: 1.6
+legend.labelspacing: 0.3
+legend.handletextpad: 0.5
+legend.columnspacing: 1.4
+
+image.cmap: cmc.lipari
+
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+savefig.facecolor: white
+savefig.edgecolor: white
+savefig.bbox: tight
+savefig.pad_inches: 0.05

@@ -1,0 +1,75 @@
+# Open two-spine statistical style: top/right spines removed, outward ticks, low visual clutter.
+
+figure.constrained_layout.use: True
+figure.facecolor: white
+figure.edgecolor: white
+
+axes.facecolor: white
+axes.edgecolor: 222222
+axes.linewidth: 0.8
+axes.labelcolor: 1A1A1A
+axes.titlecolor: 1A1A1A
+axes.titlepad: 7.0
+axes.labelpad: 5.0
+axes.spines.top: False
+axes.spines.right: False
+axes.axisbelow: True
+axes.grid: False
+axes.grid.axis: y
+axes.grid.which: major
+axes.unicode_minus: True
+axes.prop_cycle: cycler('color', ['0C5DA5', '00B945', 'FF9500', 'FF2C00', '845B97', '474747', '9E9E9E'])
+
+text.color: 1A1A1A
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, Liberation Sans, Nimbus Sans, DejaVu Sans, sans-serif
+mathtext.fontset: stixsans
+
+xtick.direction: out
+ytick.direction: out
+xtick.top: False
+ytick.right: False
+xtick.minor.visible: False
+ytick.minor.visible: False
+xtick.major.size: 3.8
+xtick.minor.size: 2.0
+ytick.major.size: 3.8
+ytick.minor.size: 2.0
+xtick.major.width: 0.8
+xtick.minor.width: 0.6
+ytick.major.width: 0.8
+ytick.minor.width: 0.6
+xtick.major.pad: 4.5
+ytick.major.pad: 4.5
+xtick.color: 222222
+ytick.color: 222222
+
+grid.color: B0B0B0
+grid.linestyle: --
+grid.linewidth: 0.6
+grid.alpha: 0.45
+
+lines.linewidth: 1.6
+lines.markersize: 4.8
+lines.markeredgewidth: 0.75
+patch.linewidth: 0.75
+
+legend.frameon: False
+legend.fancybox: False
+legend.framealpha: 0.95
+legend.edgecolor: 222222
+legend.borderaxespad: 0.4
+legend.handlelength: 1.6
+legend.labelspacing: 0.3
+legend.handletextpad: 0.5
+legend.columnspacing: 1.4
+
+image.cmap: cmc.lipari
+
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+savefig.facecolor: white
+savefig.edgecolor: white
+savefig.bbox: tight
+savefig.pad_inches: 0.05
